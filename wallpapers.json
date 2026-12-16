@@ -1,0 +1,57 @@
+{
+  "categories": [
+    "Featured",
+    "Abstract",
+    "Nature"
+  ],
+  "wallpapers": [
+    {
+      "id": "aurora",
+      "title": "Aurora Glass",
+      "category": "Featured",
+      "image": "https://cdn.jsdelivr.net/gh/aftabahmad-Designer/glassy-wallpapers@main/images/aurora.jpg",
+      "thumb": "https://cdn.jsdelivr.net/gh/aftabahmad-Designer/glassy-wallpapers@main/images/aurora_thumb.jpg",
+      "premium": false
+    },
+    {
+      "id": "midnight",
+      "title": "Midnight City",
+      "category": "Featured",
+      "image": "https://cdn.jsdelivr.net/gh/aftabahmad-Designer/glassy-wallpapers@main/images/midnight.jpg",
+      "thumb": "https://cdn.jsdelivr.net/gh/aftabahmad-Designer/glassy-wallpapers@main/images/midnight_thumb.jpg",
+      "premium": false
+    },
+    {
+      "id": "ember",
+      "title": "Ember Peak",
+      "category": "Abstract",
+      "image": "https://cdn.jsdelivr.net/gh/aftabahmad-Designer/glassy-wallpapers@main/images/ember.jpg",
+      "thumb": "https://cdn.jsdelivr.net/gh/aftabahmad-Designer/glassy-wallpapers@main/images/ember_thumb.jpg",
+      "premium": true
+    },
+    {
+      "id": "ocean",
+      "title": "Ocean Mist",
+      "category": "Nature",
+      "image": "https://cdn.jsdelivr.net/gh/aftabahmad-Designer/glassy-wallpapers@main/images/ocean.jpg",
+      "thumb": "https://cdn.jsdelivr.net/gh/aftabahmad-Designer/glassy-wallpapers@main/images/ocean_thumb.jpg",
+      "premium": false
+    },
+    {
+      "id": "neon",
+      "title": "Neon Dusk",
+      "category": "Abstract",
+      "image": "https://cdn.jsdelivr.net/gh/aftabahmad-Designer/glassy-wallpapers@main/images/neon.jpg",
+      "thumb": "https://cdn.jsdelivr.net/gh/aftabahmad-Designer/glassy-wallpapers@main/images/neon_thumb.jpg",
+      "premium": true
+    },
+    {
+      "id": "forest",
+      "title": "Glass Forest",
+      "category": "Nature",
+      "image": "https://cdn.jsdelivr.net/gh/aftabahmad-Designer/glassy-wallpapers@main/images/forest.jpg",
+      "thumb": "https://cdn.jsdelivr.net/gh/aftabahmad-Designer/glassy-wallpapers@main/images/forest_thumb.jpg",
+      "premium": false
+    }
+  ]
+}
